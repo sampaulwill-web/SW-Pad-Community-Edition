@@ -1,0 +1,65 @@
+# SW Pad Community Edition
+# Security and Build Protection
+
+# Android Build Files
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Signing Keys
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+key.properties
+signing.properties
+
+# API Keys and Secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+apikey.properties
+api_keys.json
+credentials.json
+client_secret*.json
+service-account*.json
+google-services.json
+
+# Private User Data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+private/
+backups/
+user_data/
+personal_data/
+
+# Temporary Files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Gradle Wrapper Exception
+!gradle/wrapper/gradle-wrapper.jar
